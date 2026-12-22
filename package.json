@@ -1,0 +1,19 @@
+{
+  "name": "lei-shu-han-winter-wonderland",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive 3D Christmas tree experience for 雷舒涵.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "gsap": "3.12.5"
+  },
+  "devDependencies": {
+    "vite": "6.0.5"
+  },
+  "type": "module"
+}
